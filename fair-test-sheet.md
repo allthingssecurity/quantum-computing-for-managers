@@ -51,7 +51,7 @@ the main results came from ordinary computers imitating the machine.
 
 ## An example
 
-These results belong to Garden Gate, the invented milk company in this book's story. They show how many hours came off its
+These results belong to the invented milk company in this book's story. They show how many hours came off its
 rounds, against the rounds as they were driven last year.
 
 | Runner | Shorter by | Price a year |

@@ -25,15 +25,15 @@ much of it you count on.]
 
 ## An example
 
-This is the page that Garden Gate, the invented milk company in this book's story, took to its board on 10 December 2026.
-Ray is the Rounds Manager, and his notes are the things the map doesn't know.
+This is the page that the invented milk company in this book's story took to its board on 10 December 2026.
+The drivers' notes are the things the map doesn't know.
 
 **Is quantum computing for us?** Not this year, for planning our rounds. The trial did find us better ordinary planning, and we
 should buy that.
 
 | We ask you to | Price | Owner |
 |---|---|---|
-| 1. Buy the supplier's ordinary route planning for one year, with Ray's notes built in | £45,000 | Operations Director |
+| 1. Buy the supplier's ordinary route planning for one year, with the drivers' notes built in | £45,000 | Operations Director |
 | 2. Decline the three-year quantum contract | £150,000 a year, not spent | Operations Director |
 | 3. Carry on with the encryption work; report by the end of March 2027 | from the IT budget | Finance Director |
 | 4. Look again once a year at three signs | two days each December | Data analyst |

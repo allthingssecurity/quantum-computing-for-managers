@@ -17,7 +17,7 @@ Mohan Jain. Copy them, change the words in [square brackets], and use them at wo
 
 If you start with one file, make it `fair-test-sheet.md`. It works for any new technology, not only this one.
 
-Garden Gate, the milk company in the examples, is invented, and so are its results. The facts are dated 24 December 2026,
+The milk company in the examples is invented, and so are its results. The facts are dated 24 December 2026,
 and the sources are listed in the book. This field moves quickly, so check anything you mean to rely on. **Nothing here is
 legal, security or investment advice.**
 

@@ -34,5 +34,5 @@ If a supplier refuses line 7, ask why. If the parts can't be separated, you won'
 
 ## An example
 
-Garden Gate, the invented milk company in this book's story, paid a fixed £20,000 for a trial on six weeks of data. The chair's rule was that if the supplier printed any of the results, it printed them all. They forgot line 7 and
-had to ask for it later. The supplier agreed, but she could have said no.
+The invented milk company in this book's story paid a fixed £20,000 for a trial on six weeks of data. The board's rule was that if the supplier printed any of the results, it printed them all. They forgot line 7 and
+had to ask for it later. The supplier agreed, but it could have said no.

@@ -19,7 +19,7 @@ One sign is a reason to test, and it isn't yet a reason to buy.
 
 Put it in the diary for the same week each year. Somebody who knows the data does it, and reports to the Operations Director.
 The reading and the phone calls take about half a day. Rerunning last year's test on this year's ordinary software takes the
-rest of two days. At Garden Gate, the milk company in this book's story, the data analyst does both.
+rest of two days. At the milk company in this book's story, the data analyst does both.
 
 | Step | What to do |
 |---|---|
@@ -31,7 +31,7 @@ rest of two days. At Garden Gate, the milk company in this book's story, the dat
 
 | Date | Sign 1 | Sign 2 | Sign 3 | What we did | Next look |
 |---|---|---|---|---|---|
-| *December 2026 (Garden Gate, invented)* | *no* | *no* | *no* | *ordinary planning, one year* | *December 2027* |
+| *December 2026 (the milk company, invented)* | *no* | *no* | *no* | *ordinary planning, one year* | *December 2027* |
 | <br><br> | | | | | |
 | <br><br> | | | | | |
 

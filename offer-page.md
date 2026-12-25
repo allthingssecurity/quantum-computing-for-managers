@@ -30,7 +30,7 @@ what it costs to stop. If one of them is blank, ask for time.
 
 ## An example
 
-Garden Gate is the invented milk company in this book's story. These rows are from its page in July
+These rows are from the invented milk company in this book's story, from its page in July
 2026, after the trial's first results.
 
 | | What we know |
